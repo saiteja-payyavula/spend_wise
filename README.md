@@ -1,75 +1,57 @@
-# React + TypeScript + Vite
+# SpendWise – Personal Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern personal expense tracking application designed to help users manage their daily finances, monitor spending habits, and organize their budgets.
 
-Currently, two official plugins are available:
+🌐 **Live Demo:** https://spendwise-ten-jade.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **User Authentication** – Secure email/password and Google sign-in.
+- **Dashboard** – View financial activity and spending summaries.
+- **Transaction Management** – Add, view, and manage income and expenses.
+- **Category Management** – Organize transactions into categories.
+- **Budget Tracking** – Set and monitor monthly budgets.
+- **Indian Currency Support** – Designed with INR (₹) formatting.
+- **Database Integration** – Store financial data using PostgreSQL.
+- **Responsive Design** – Access the application across different screen sizes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+**Frontend**
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**Backend**
+- Node.js
+- Express
+- TypeScript
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**Database**
+- PostgreSQL
+- Prisma
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+**Authentication**
+- Email and Password
+- Google OAuth
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**Deployment**
+- Vercel – Frontend
+- Render – Backend and Database
 
-```
+## 🚀 Live Application
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Try SpendWise here:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+https://spendwise-ten-jade.vercel.app
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 💡 Project Objective
 
-```
+SpendWise was developed to provide a simple and convenient way to track personal finances. It focuses on helping users understand their spending patterns, manage expenses, and maintain better financial habits.
+
+## 👨‍💻 Developer
+
+**Saiteja Payyavula**
+
+GitHub: https://github.com/saiteja-payyavula
